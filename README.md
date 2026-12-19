@@ -22,4 +22,4 @@ Flutter and Dart, Go, PostgreSQL, Next.js, Nuxt, Laravel, Python, Firebase
 
 ## Contact
 
-[samuelajibade22@gmail.com](mailto:samuelajibade22@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ajibsbaba/)
+[LinkedIn](https://www.linkedin.com/in/ajibsbaba/)
